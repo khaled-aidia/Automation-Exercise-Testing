@@ -64,7 +64,7 @@ Automated core test scenarios using:
 ```
 src/
 docs/
-recordings/
+assets/
 pom.xml
 testng.xml
 ```
@@ -91,7 +91,7 @@ testng.xml
 
 ## 🎥 Demo
 
-Check the `assets/` folder for execution demo.
+[Click here to watch the demo](assets/vid.mp4)
 
 ---
 
@@ -104,6 +104,5 @@ Check the `assets/` folder for execution demo.
 
 ## 👨‍💻 Author
 
-**Khaled Aidia**
-**01010581936**
-**(https://www.linkedin.com/in/khaled-aidia-155074324/)**
+**Khaled Aidia**  
+[LinkedIn](https://www.linkedin.com/in/khaled-aidia-155074324/)
